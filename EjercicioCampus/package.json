@@ -1,0 +1,17 @@
+{
+  "name": "ejerciciocampus",
+  "version": "1.0.0",
+  "description": "Practica de campus con NODE JS y NPM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "explorar": "node index.js"
+
+  },
+  "keywords": [
+    "nodejs",
+    "npm"
+  ],
+  "author": "Axel Carreto",
+  "license": "ISC"
+}

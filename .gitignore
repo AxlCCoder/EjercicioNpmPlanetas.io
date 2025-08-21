@@ -1,0 +1,4 @@
+# Dependency directories siempre que exista una carpeta node_modules, es buena idea crear un archivo .gitignore en la raiz del proyecto con contenido node_modules
+# con el din de que subamos el proyecto al repositorio y no se suba la carpeta node_modules
+# Esto es porque la carpeta node_modules puede ser muy pesada y no es necesario subirla al repositorio
+node_modules/
